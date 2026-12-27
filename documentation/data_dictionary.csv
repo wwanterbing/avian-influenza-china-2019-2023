@@ -1,0 +1,71 @@
+file,field,unit_or_type,definition,source_ids
+provincial_data.csv,province_code,code,"Two-digit province key, including municipalities and autonomous regions.",NBS
+provincial_data.csv,province,text,English jurisdiction label used in the analysis.,BO
+provincial_data.csv,region,category,North (15 jurisdictions) or South (16 jurisdictions).,BO
+provincial_data.csv,napr_pct,%,Published five-year environmental influenza A nucleic acid positivity rate (NAPR).,BO
+provincial_data.csv,human_cases,cases,Count of reported human avian influenza cases in the specified time and geographic or subtype group.,CHP|FIC|WHO
+provincial_data.csv,person_years,person-years,Sum of the five annual year-end resident populations.,NBS
+provincial_data.csv,incidence_10m,cases per 10 million person-years,"10,000,000 times reported cases divided by cumulative person-years. Stored to six decimal places as in the analysis.",CHP|NBS
+provincial_data.csv,precipitation_mm,mm/month,Arithmetic mean of the five annual values. Annual definition — Mean of 12 provincial monthly precipitation totals.,CLIM
+provincial_data.csv,temperature_c,degrees Celsius,Arithmetic mean of the five annual values. Annual definition — Mean of 12 provincial monthly mean temperatures.,CLIM
+provincial_data.csv,forest_pct,%,Arithmetic mean of the five annual values. Annual definition — Forest coverage percentage reported for the province.,NBS
+provincial_data.csv,wetland_pct,%,"Arithmetic mean of the five annual values. Annual definition — Wetland area in square kilometres divided by provincial area, multiplied by 100.",NBS|AREA
+provincial_data.csv,water_pct,%,"Arithmetic mean of the five annual values. Annual definition — Sum of river, lake, reservoir and pond surface areas divided by provincial area, multiplied by 100.",LAND|AREA
+provincial_data.csv,road_density,km per 100 km²,"Arithmetic mean of the five annual values. Annual definition — Road length in kilometres divided by provincial area, multiplied by 100.",NBS|AREA
+provincial_data.csv,poultry_consumption,kg per person per year,"Arithmetic mean of the five annual values. Annual definition — Annual per-capita household poultry consumption, excluding consumption through dining-out services.",NBS
+provincial_data.csv,poultry_density,"10,000 birds per km²","Arithmetic mean of the five annual values. Annual definition — Year-end poultry inventory in units of 10,000 birds divided by provincial area.",STOCK|AREA
+provincial_data.csv,population_density,persons per km²,Arithmetic mean of the five annual values. Annual definition — Year-end resident population divided by provincial area.,NBS|AREA
+provincial_data.csv,gdp_per_capita,CNY per person per year,Arithmetic mean of the five annual values. Annual definition — Nominal gross domestic product divided by year-end resident population.,NBS
+provincial_data.csv,health_exp_per_capita,CNY per person per year,Arithmetic mean of the five annual values. Annual definition — Nominal local government health expenditure divided by year-end resident population.,NBS
+provincial_data.csv,beds_per_10000,"beds per 10,000 residents","Arithmetic mean of the five annual values. Annual definition — Health institution beds divided by year-end resident population, multiplied by 10,000.",NBS
+provincial_subtypes.csv,province_code,code,"Two-digit province key, including municipalities and autonomous regions.",NBS
+provincial_subtypes.csv,H5N1,cases,Cumulative reported human A(H5N1) cases in the province.,CHP|FIC|WHO
+provincial_subtypes.csv,H5N6,cases,Cumulative reported human A(H5N6) cases in the province.,CHP|FIC|WHO
+provincial_subtypes.csv,H7N9,cases,Cumulative reported human A(H7N9) cases in the province.,CHP|FIC|WHO
+provincial_subtypes.csv,H9N2,cases,Cumulative reported human A(H9N2) cases in the province.,CHP|FIC|WHO
+provincial_subtypes.csv,H3N8,cases,Cumulative reported human A(H3N8) cases in the province.,CHP|FIC|WHO
+provincial_subtypes.csv,H7N4,cases,Cumulative reported human A(H7N4) cases in the province.,CHP|FIC|WHO
+provincial_subtypes.csv,H10N8,cases,Cumulative reported human A(H10N8) cases in the province.,CHP|FIC|WHO
+provincial_subtypes.csv,H10N3,cases,Cumulative reported human A(H10N3) cases in the province.,CHP|FIC|WHO
+provincial_subtypes.csv,H10N5,cases,Cumulative reported human A(H10N5) cases in the province.,CHP|FIC|WHO
+napr_provenance.csv,province_code,code,"Two-digit province key, including municipalities and autonomous regions.",NBS
+napr_provenance.csv,province,text,English jurisdiction label used in the analysis.,BO
+napr_provenance.csv,source_name,text,Province label printed in the source.,BO
+napr_provenance.csv,source_table,text,Original table identifier.,BO
+napr_provenance.csv,source_row,integer,Number in the No. column of the source.,BO
+napr_provenance.csv,napr_pct,%,Published five-year environmental influenza A nucleic acid positivity rate (NAPR).,BO
+napr_provenance.csv,source_id,text,Citation key in data_sources.csv.,BO
+annual_inputs.csv,province_code,code,"Two-digit province key, including municipalities and autonomous regions.",NBS
+annual_inputs.csv,year,year,Calendar year of the annual inputs.,NBS|CLIM|LAND|STOCK
+annual_inputs.csv,resident_population,persons,"Year-end resident population, converted from units of 10,000 persons.",NBS
+annual_inputs.csv,precipitation_mm,mm/month,Mean of 12 provincial monthly precipitation totals.,CLIM
+annual_inputs.csv,temperature_c,degrees Celsius,Mean of 12 provincial monthly mean temperatures.,CLIM
+annual_inputs.csv,forest_pct,%,Forest coverage percentage reported for the province.,NBS
+annual_inputs.csv,wetland_pct,%,"Wetland area in square kilometres divided by provincial area, multiplied by 100.",NBS|AREA
+annual_inputs.csv,water_pct,%,"Sum of river, lake, reservoir and pond surface areas divided by provincial area, multiplied by 100.",LAND|AREA
+annual_inputs.csv,road_density,km per 100 km²,"Road length in kilometres divided by provincial area, multiplied by 100.",NBS|AREA
+annual_inputs.csv,poultry_consumption,kg per person per year,"Annual per-capita household poultry consumption, excluding consumption through dining-out services.",NBS
+annual_inputs.csv,poultry_density,"10,000 birds per km²","Year-end poultry inventory in units of 10,000 birds divided by provincial area.",STOCK|AREA
+annual_inputs.csv,population_density,persons per km²,Year-end resident population divided by provincial area.,NBS|AREA
+annual_inputs.csv,gdp_per_capita,CNY per person per year,Nominal gross domestic product divided by year-end resident population.,NBS
+annual_inputs.csv,health_exp_per_capita,CNY per person per year,Nominal local government health expenditure divided by year-end resident population.,NBS
+annual_inputs.csv,beds_per_10000,"beds per 10,000 residents","Health institution beds divided by year-end resident population, multiplied by 10,000.",NBS
+monthly_regional.csv,year,year,Calendar year. For human cases this is the year of symptom onset.,BO|CHP
+monthly_regional.csv,month,1–12,Calendar month. For human cases this is the month of symptom onset.,BO|CHP
+monthly_regional.csv,region,category,North (15 jurisdictions) or South (16 jurisdictions).,BO
+monthly_regional.csv,flua_pct,%,Regional monthly environmental influenza A NAPR as published.,BO
+monthly_regional.csv,h5_pct,%,Regional monthly environmental H5 NAPR as published.,BO
+monthly_regional.csv,h7_pct,%,Regional monthly environmental H7 NAPR as published.,BO
+monthly_regional.csv,h9_pct,%,Regional monthly environmental H9 NAPR as published.,BO
+monthly_regional.csv,human_cases,cases,Count of reported human avian influenza cases in the specified time and geographic or subtype group.,CHP|FIC|WHO
+monthly_subtypes.csv,year,year,Calendar year. For human cases this is the year of symptom onset.,CHP
+monthly_subtypes.csv,month,1–12,Calendar month. For human cases this is the month of symptom onset.,CHP
+monthly_subtypes.csv,subtype,category,Reported influenza A virus subtype of human infections.,CHP|FIC|WHO
+monthly_subtypes.csv,human_cases,cases,Count of reported human avian influenza cases in the specified time and geographic or subtype group.,CHP|FIC|WHO
+spatial_points.csv,province_code,code,"Two-digit province key, including municipalities and autonomous regions.",NBS
+spatial_points.csv,x_m,m,Easting of the provincial interior point in the study Albers projection.,GEO
+spatial_points.csv,y_m,m,Northing of the provincial interior point in the study Albers projection.,GEO
+spatial_weights.csv,graph,category,"Weight specification. Values are knn5, knn6, queen and inverse_distance.",GEO
+spatial_weights.csv,from_code,code,Row key for the focal province.,GEO
+spatial_weights.csv,to_code,code,Column key for the neighboring province.,GEO
+spatial_weights.csv,weight,unitless,Positive row-standardized weight. Unlisted pairs have weight zero.,GEO
